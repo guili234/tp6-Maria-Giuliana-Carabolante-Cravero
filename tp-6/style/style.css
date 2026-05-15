@@ -1,0 +1,133 @@
+body {
+  background-color:whitesmoke;
+  align-items: center;
+  justify-items: center;
+}
+header{
+    display: flex;
+}
+.titulo{
+    margin-left: 30%;
+}
+.acercade{
+margin-left: 30%;
+
+}
+.contacto{
+margin-left: 60%;
+margin-top: -21px;
+}
+.inicio2{
+margin-left: 30%;
+}
+.contacto2{
+margin-left: 60%;
+margin-top: -21px;
+}
+.inicio3{
+margin-left: 30%;
+}
+.acercade3{
+margin-left: 60%;
+margin-top: -19px;
+}
+.imagenlogo{
+    margin-left: 40px;
+    margin-top: 10px;
+}
+.imagen{
+    margin-left: 85px;
+}
+.imagenlogo1{
+  margin-top: 25px;
+  margin-right: 10px;
+}
+.tarjeta {
+  border: 2px solid black;
+  background-color: rgb(213, 193, 225);
+  height: 100px;
+  width: 1050px;
+  margin-left: 100px;
+}
+.tarjeta2 {
+  border: 2px solid black;
+  background-color: rgb(213, 193, 225);
+  height: 25px;
+  width: 1010px;
+  margin-left: 100px;
+  list-style-type: none;
+  text-decoration: none;
+}
+.tarjeta3 {
+  border: 2px solid black;
+  background-color: rgb(213, 193, 225);
+  height: 1040px;
+  width: 1050px;
+  margin-left: 100px;
+}
+.tarjeta4{
+  border: 2px solid black;
+  background-color: rgb(213, 193, 225);
+  height: 120px;
+  width: 1050px;
+  margin-left: 100px;
+  margin-top: 13px;
+  text-align: right;
+}
+h1{
+  margin-left: 35%;
+}
+p{
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.texto{
+  margin-right: 600px;
+  margin-top: -100px;
+  margin-left: -100px;
+}
+.tarjetadegrandoteyoreguitas{
+    display: flex;
+}
+.grandote{
+  border: 2px solid black;
+  background-color: rgb(144, 204, 212);
+  height: 450px;
+  width: 400px;
+  margin-left: 50px;
+  margin-top: 50px;
+  border-radius:  5% 5% 5% 5%;
+}
+.orejitas{
+  border: 2px solid black;
+  background-color: rgb(144, 204, 212);
+  height: 450px;
+  width: 400px;
+  margin-left: 150px;
+  margin-top: 50px;
+  border-radius:  5% 5% 5% 5%;
+}
+.tarjetadebaronycanela{
+    display: flex;
+}
+.baron{
+  border: 2px solid black;
+  background-color: rgb(144, 204, 212);
+  height: 450px;
+  width: 400px;
+  margin-left: 50px;
+  margin-top: 50px;
+  border-radius:  5% 5% 5% 5%;
+}
+.canela{
+  border: 2px solid black;
+  background-color: rgb(144, 204, 212);
+  height: 450px;
+  width: 400px;
+  margin-left: 150px;
+  margin-top: 50px;
+  border-radius:  5% 5% 5% 5%;
+}
+.imagencanela{
+  margin-left: 185px;
+}
